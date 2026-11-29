@@ -1,0 +1,40 @@
+{
+    "name": "captchala/typecho",
+    "description": "CaptchaLa CAPTCHA plugin for Typecho 1.2+: privacy-first CAPTCHA on the comment and registration forms.",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://captcha.la/",
+    "keywords": [
+        "typecho",
+        "captcha",
+        "captchala",
+        "anti-spam",
+        "comment",
+        "register"
+    ],
+    "support": {
+        "email": "supply@captcha.la",
+        "issues": "https://github.com/Captcha-La/captchala-typecho/issues",
+        "docs": "https://docs.captcha.la/cms/typecho",
+        "source": "https://github.com/Captcha-La/captchala-typecho"
+    },
+    "authors": [
+        {
+            "name": "CaptchaLa",
+            "email": "supply@captcha.la",
+            "homepage": "https://captcha.la/",
+            "role": "Lead Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "captchala/captchala-php": "^1.2.8"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "vendor-dir": "vendor"
+    }
+}
